@@ -1,0 +1,434 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALUREA Lotion — Gentle Care, Thoughtful Science</title>
+  <meta name="description" content="Learn about lotions: benefits, ingredients, routines, and sustainability. Find the right lotion for your skin type with ALUREA's simple guides." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🥥%3C/text%3E%3C/svg%3E" />
+  <meta property="og:title" content="ALUREA Lotion — Gentle Care, Thoughtful Science" />
+  <meta property="og:description" content="A calm, informative guide to lotions: what they do, how they work, and how to choose." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{
+      --cream:#FFF7E9;
+      --white:#FFFFFF;
+      --lt-brown:#C8A976;  /* light brown */
+      --med-brown:#9C7A46;
+      --dk-brown:#5A4636;
+      --ink:#3c342e;       /* text */
+      --muted:#8a7f75;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(60,52,46,.08);
+      --shadow-2:0 4px 16px rgba(60,52,46,.12);
+      --focus: 0 0 0 3px rgba(200,169,118,.35);
+    }
+    *{box-sizing:border-box}
+    html, body{margin:0;padding:0}
+    body{
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink);
+      background:linear-gradient(180deg, var(--cream), #FFFDF8 50%, var(--white) 100%);
+      line-height:1.6;
+    }
+    a{color:var(--med-brown); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin-inline:auto;padding:0 20px}
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:40;
+      backdrop-filter:saturate(1.2) blur(6px);
+      background:rgba(255,247,233,.75);
+      border-bottom:1px solid rgba(156,122,70,.15);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.5px;
+      color:var(--dk-brown);
+    }
+    .brand-badge{
+      width:36px; height:36px; display:grid; place-items:center;
+      border-radius:50%; background:var(--white); box-shadow:var(--shadow-2);
+      border:1px solid rgba(156,122,70,.18);
+      font-size:18px;
+    }
+    nav ul{list-style:none; margin:0; padding:0; display:flex; gap:20px}
+    nav a{
+      display:inline-block; padding:8px 12px; border-radius:999px;
+      color:var(--dk-brown);
+    }
+    nav a:hover{background:rgba(200,169,118,.12)}
+    .cta{
+      background:var(--lt-brown); color:white; border:none; border-radius:999px;
+      padding:10px 16px; font-weight:600; box-shadow:var(--shadow-2); cursor:pointer;
+    }
+    .cta:hover{filter:saturate(1.1) brightness(1.02)}
+    .menu-btn{display:none; background:transparent; border:none; font-size:24px}
+    /* Hero */
+    .hero{
+      padding:56px 0 36px;
+    }
+    .hero-wrap{
+      display:grid; grid-template-columns: 1.15fr .85fr; gap:28px; align-items:center;
+    }
+    .hero-card{
+      background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow);
+      padding:28px; border:1px solid rgba(156,122,70,.15);
+    }
+    .eyebrow{font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+    h1{
+      margin:.25em 0 .3em; line-height:1.1; font-size:clamp(28px, 3.2vw, 42px); color:var(--dk-brown);
+    }
+    .hero p{font-size:1.05rem; color:#51463d}
+    .hero-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+    .secondary{background:transparent; border:1.5px solid var(--lt-brown); color:var(--med-brown)}
+    .tagline{
+      display:flex; gap:10px; align-items:center; color:var(--muted); font-size:.95rem; margin-top:10px;
+    }
+    .bottle{
+      background:linear-gradient(160deg, #fff, #fffaf1);
+      border-radius:var(--radius); border:1px solid rgba(156,122,70,.15); box-shadow:var(--shadow);
+      padding:24px; display:grid; place-items:center; position:relative; overflow:hidden; min-height:360px;
+    }
+    .soft-dots{
+      position:absolute; inset:-30% -10% auto auto; width:380px; height:380px; border-radius:50%;
+      background:radial-gradient(closest-side, rgba(200,169,118,.18), rgba(200,169,118,0) 70%);
+      transform:translate(12%, -12%);
+    }
+    /* Sections */
+    section{padding:56px 0}
+    h2{font-size:clamp(22px, 2.4vw, 32px); color:var(--dk-brown); margin:0 0 14px}
+    .lead{color:#5a5048}
+    .grid{display:grid; gap:18px}
+    .cards-3{grid-template-columns:repeat(3, 1fr)}
+    .card{
+      background:var(--white); border-radius:var(--radius); padding:22px; border:1px solid rgba(156,122,70,.15); box-shadow:var(--shadow);
+    }
+    .card h3{margin:0 0 8px; color:var(--dk-brown)}
+    .pill{
+      display:inline-block; font-size:.8rem; padding:4px 10px; border-radius:999px; background:rgba(200,169,118,.12); color:var(--med-brown);
+      border:1px solid rgba(156,122,70,.20); margin-bottom:10px;
+    }
+    /* Compare table */
+    .table{
+      width:100%; border-collapse:separate; border-spacing:0; background:var(--white);
+      border:1px solid rgba(156,122,70,.2); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);
+    }
+    .table th, .table td{padding:14px 16px; text-align:left; vertical-align:top}
+    .table thead th{background:#fdf5e6; color:#5a4636; font-weight:700; border-bottom:1px solid rgba(156,122,70,.25)}
+    .table tbody tr + tr td{border-top:1px solid rgba(156,122,70,.15)}
+    /* Steps */
+    .steps{counter-reset:step}
+    .step{display:flex; gap:16px; align-items:flex-start}
+    .step + .step{margin-top:14px}
+    .step .num{
+      width:36px; height:36px; border-radius:50%; background:var(--lt-brown);
+      color:white; display:grid; place-items:center; font-weight:700; box-shadow:var(--shadow-2);
+    }
+    /* FAQ */
+    details{
+      background:var(--white); border:1px solid rgba(156,122,70,.18); border-radius:14px; padding:14px 16px; box-shadow:var(--shadow);
+    }
+    details + details{margin-top:10px}
+    summary{cursor:pointer; font-weight:600; color:var(--dk-brown)}
+    details[open] summary{color:var(--med-brown)}
+    /* Newsletter / Contact */
+    .form{
+      display:grid; gap:12px; grid-template-columns:1.3fr .7fr; align-items:center;
+      background:var(--white); border:1px solid rgba(156,122,70,.18); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow);
+    }
+    .form input, .form textarea{
+      width:100%; border:1.5px solid rgba(156,122,70,.28); border-radius:12px; padding:12px 12px; font:inherit; color:var(--ink); background:#fffdfa;
+    }
+    .form textarea{min-height:110px; resize:vertical}
+    input:focus, textarea:focus, button:focus{outline:none; box-shadow:var(--focus)}
+    .note{font-size:.9rem; color:var(--muted)}
+    /* Footer */
+    footer{
+      background:linear-gradient(180deg, #fff, #fff7ea); border-top:1px solid rgba(156,122,70,.16);
+      margin-top:40px; padding:26px 0; color:#6b6158;
+    }
+    .footer-grid{display:grid; gap:16px; grid-template-columns: 1.2fr 1fr 1fr}
+    .tiny{font-size:.85rem; color:#7b7167}
+    .badges{display:flex; gap:8px; flex-wrap:wrap}
+    .badge{
+      font-size:.78rem; padding:6px 10px; background:#fff; border:1px solid rgba(156,122,70,.25); border-radius:999px; color:#6b5539;
+    }
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero-wrap{grid-template-columns:1fr}
+      .form{grid-template-columns:1fr}
+      .cards-3{grid-template-columns:1fr 1fr}
+      nav ul{display:none; position:absolute; top:60px; right:16px; background:var(--white); padding:12px; border-radius:12px; box-shadow:var(--shadow); border:1px solid rgba(156,122,70,.2)}
+      nav ul.open{display:flex; flex-direction:column}
+      .menu-btn{display:block}
+    }
+    @media (max-width: 600px){
+      .cards-3{grid-template-columns:1fr}
+      .hero{padding-top:42px}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header aria-label="Primary">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-badge" aria-hidden="true">🌿</span>
+        <span>ALUREA</span>
+      </a>
+      <nav>
+        <button class="menu-btn" aria-label="Toggle menu" id="menuBtn">☰</button>
+        <ul id="menu">
+          <li><a href="#learn">Learn</a></li>
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#routine">Routine</a></li>
+          <li><a href="#sustainability">Sustainability</a></li>
+          <li><a href="#faq">About Us</a></li>
+        </ul>
+      </nav>
+      <button class="cta" onclick="document.getElementById('newsletter').scrollIntoView({behavior:'smooth'})">
+        Get Tips
+      </button>
+    </div>
+  </header>
+
+<!-- Hero -->
+<main id="top">
+  <section class="hero container">
+    <div class="hero-wrap">
+      <div class="hero-card">
+        <div class="eyebrow">Act, Love and Uplift</div>
+        <p>
+          Alurea is a moisturizing lotion specially made to provide you with soft, soothing, and deeply hydrated skin. 
+          This lotion not only helps keep your skin moisturized throughout the day, but it can also be used as a skin cleanser.
+        </p>
+        <div class="hero-actions">
+          <button class="cta" onclick="document.getElementById('learn').scrollIntoView({behavior:'smooth'})">Start Learning</button>
+          <button class="cta secondary" onclick="document.getElementById('sustainability').scrollIntoView({behavior:'smooth'})">Benefits and Impacts</button>
+        </div>
+      </div> <!-- closes hero-card -->
+    </div> <!-- closes hero-wrap -->
+  </section>
+
+ <!-- Learn: Types & Benefits -->
+    <section id="learn">
+      <div class="container">
+        <h2>What is Alurea Moisturizing Lotion?</h2>
+        <p class="lead">A good lotion hydrates, softens, and supports the skin barrier.</p>
+        <div class="grid cards-3" role="list">
+          <article class="card" role="listitem">
+            <span class="pill">Skin Sensitive</span>
+            <h3>Barrier Support</h3>
+            <p>Our product offers a healthy alternative to conventional lotions, making it an ideal choice for those who prioritize both skin health and comfort.</p>
+          </article>
+          <article class="card" role="listitem">
+            <span class="pill">MultiFunctional</span>
+            <h3>Rich and Efficient Lotion</h3>
+            <p>It also contains compounds that can reduce inflammation, pain, swelling, and soreness, making it beneficial for conditions like burns and sunburns.</p>
+          </article>
+          <article class="card" role="listitem">
+            <span class="pill">User and Environmental Friendly </span>
+            <h3>Friendly Lotion and Packaging</h3>
+            <p>Our product is safe with recyclable packaging, making it environmentally friendly with natural ingredients that aren't harsh or harmful to the skin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  <!-- Ingredient Guide -->
+    <section id="ingredients">
+      <div class="container">
+        <h2>Ingredient Guide</h2>
+        <p class="lead">Here are the optimized ingredients of our lotion and its benefits</p>
+        <table class="table" aria-describedby="ingredients">
+          <thead>
+            <tr>
+              <th scope="col">Ingredient</th>
+              <th scope="col">Benefit</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aloin</td>
+              <td>Anti-Inflammatory</td>
+              <td>Used in lotions for its moisturizing, anti-inflammatory, and skin-healing properties</td>
+            </tr>
+            <tr>
+              <td>Glucomannan</td>
+              <td>Stimulates Collagen for skin healing</td>
+              <td>Exceptional water-absorbing properties, which help hydrate and moisturize the skin</td>
+            </tr>
+            <tr>
+              <td>Caffeic Acid</td>
+              <td>Reduce swelling and puffiness of the skin </td>
+              <td>Improve skin conditions like wrinkled, dull and saggy skin due to oxidative stress</td>
+            </tr>
+            <tr>
+              <td>Beta-Glucan</td>
+              <td>Deeply Hydrates and forms a protective barrier </td>
+              <td>Soothing and hydrating irritated skin to diminishing the look of fine lines and wrinkles.</td>
+            </tr>
+            <tr>
+              <td>Saponins</td>
+              <td>Gently Cleanse and strips the dirt without drying the skin</td>
+              <td>Cleansing, foaming, and emulsifying properties</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  <!-- Routine Steps -->
+    <section id="routine">
+      <div class="container">
+        <h2>How to Use Alurea Moisturizing Lotion for better results</h2>
+        <div class="card">
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <div> Apply lotion to cleansed skin immediately <strong>after a shower</strong>.</div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <div>Apply a <strong>coin-sized dollop</strong> of Alurea Lotion on your palm and apply from the bottom up.</div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <div><strong> Evenly distribute</strong> the lotion over your entire body.</div>
+            </div>
+            <div class="step">
+              <div class="num">4</div>
+              <div><strong>Stay consistent.</strong> Twice daily on dry areas; increase during colder months.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability -->
+    <section id="sustainability">
+      <div class="container">
+        <h2>Sustainability of Alurea</h2>
+        <div class="grid cards-3">
+          <article class="card">
+            <h3>Safer Choice</h3>
+            <p>The Ingredients are plant-based, biodegradable and much not likely to cause breakouts therefore making them a more eco-friendly and skin-friendly.
+.</p>
+          </article>
+          <article class="card">
+            <h3>Safer Packaging</h3>
+            <p>our product is safe with recyclable packaging, making it environmentally friendly with natural ingredients that aren't harsh or harmful to the skin.</p>
+          </article>
+          <article class="card">
+            <h3>Right-Sized Routines</h3>
+            <p>Use what you’ll finish. A consistent, minimal routine is kinder to your skin and the planet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+ <!-- About Us -->
+    <section id="faq">
+      <div class="container">
+        <h2>About Us</h2>
+        <details>
+          <summary>What is this website for?</summary>
+          <p>This website is designed to provide additional information about our project - Alurea; and to provide references.</p>
+        </details>
+        <details>
+          <summary>Who are the brains behind this project?</summary>
+          <p><strong>Dizon</strong>, Liel </p>
+          <p><strong>Galang</strong>, Princess </p> 
+     	  <p><strong>Marcos</strong>, Cheska </p>
+          <p><strong>Marquez</strong>, Miguel </p>
+          <p><strong>Pagarigan</strong>, Shem </p>
+          <p><strong>Tolosa</strong>, Tien</p>
+        </details>
+        <details>
+          <summary>References</summary>
+          <p>Xiao, J., Chen, S., Chen, Y., and Su, J. (2022). The potential health benefits of aloin from genus Aloe. Phytotherapy Research, 36(2), 873-890.</p>
+
+<p>Kurt, A. (2021). Salep glucomannan: properties and applications. Polysaccharides: Properties and Applications, 177-203.</p>
+
+<p>Zhu, F., Du, B., and Xu, B. (2016). A critical review on production and industrial applications of beta-glucans. Food Hydrocolloids, 52, 275-288.</p>
+
+<p>Magnani, C., Isaac, V. L. B., Correa, M. A., and Salgado, H. R. N. (2014). Caffeic acid: a review of its potential use in medications and cosmetics. Analytical methods, 6(10), 3203-3210.</p>
+
+<p>Bezerra, K. G. O., Rufino, R. D., Luna, J. M., and Sarubbo, L. A. (2018). Saponins and microbial biosurfactants: potential raw materials for the formulation of cosmetics. Biotechnology progress, 34(6), 1482-1493.</p>
+        </details>
+      </div>
+    </section>
+
+  <!-- Newsletter -->
+  <section id="newsletter">
+    <div class="container">
+      <h2>Want to know more about Alurea?</h2>
+      <p class="lead">Enter your email address and your questions or queries.</p>
+      <form class="form" id="subscribeForm" novalidate>
+        <input type="email" id="email" name="email" placeholder="Your email address" aria-label="Email" required />
+        <div style="grid-column: 1 / -1; margin-top: 10px;">
+          <textarea name="message" placeholder="Questions or skin goals (optional)" aria-label="Message (optional)"></textarea>
+        </div>
+        <button class="cta" type="submit">Enter</button>
+        <div class="note" style="grid-column: 1 / -1; margin-top: 8px;">
+          Do not click "Enter" — there are no codes for that lol
+        </div>
+      </form>
+      <div id="toast" role="status" aria-live="polite" style="display: none; margin-top: 12px;" class="pill"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="brand" style="gap:8px">
+        <span class="brand-badge">🌿</span><strong>ALUREA</strong>
+      </div>
+      <p class="tiny" style="margin-top:8px">Informational site about lotions: benefits, routines, and mindful choices.</p>
+      <div class="badges">
+        <span class="badge">Fragrance-Free Friendly</span>
+        <span class="badge">Paraben-Free</span>
+        <span class="badge">Eco-Friendly</span>
+      </div>
+    </div>
+    <div>
+      <strong class="tiny" style="text-transform:uppercase; letter-spacing:.08em">Explore</strong>
+      <ul class="tiny" style="list-style:none; padding:0; margin:8px 0 0">
+        <li><a href="#learn">Learn</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#routine">Routine</a></li>
+        <li><a href="#sustainability">Sustainability</a></li>
+        <li><a href="#faq">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong class="tiny" style="text-transform:uppercase; letter-spacing:.08em">Contact</strong>
+      <p class="tiny">markezmigol@gmail.com<br/>Manila, PH</p>
+      <p class="tiny">© <span id="year"></span> ALUREA. For GenChem only.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        e.preventDefault();
+        document.querySelector(id)?.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
+
+
